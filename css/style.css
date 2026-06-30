@@ -1,0 +1,447 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav .navfont {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 204px;
+  justify-content: space-between;
+  padding: 55px 70px 55px 70px;
+}
+nav img {
+  width: 200px;
+  height: 50px;
+}
+
+header {
+  width: 100%;
+}
+header .headimg img {
+  width: 100%;
+}
+header .two-img {
+  padding: 100px 100px 100px 400px;
+}
+header .two-img img {
+  width: 750px;
+  height: 500px;
+}
+header .aboutus {
+  display: flex;
+  gap: 50px;
+  padding: 0px 180px 0px 180px;
+  width: 500px;
+  height: 500px;
+}
+header .aboutus img {
+  width: 500px;
+  height: 500px;
+}
+header .sabzavitlar {
+  padding: 100px 180px 100px 180px;
+}
+header .sabzavitlar img {
+  width: 100%;
+}
+header .counter {
+  width: 100%;
+}
+header .counter img {
+  width: 100%;
+}
+header .offer {
+  width: 100%;
+}
+header .offer img {
+  width: 100%;
+}
+header .whoare {
+  width: 100%;
+}
+header .whoare img {
+  width: 100%;
+}
+header .gallery {
+  width: 100%;
+  height: 700px;
+  background-color: #F1F8F4;
+}
+header .gallery img {
+  width: 100%;
+  margin-top: 120px;
+}
+header .garden img {
+  width: 500px;
+}
+header {
+  height: 100vh;
+  background-image: url(/photos/Newslatteer.png);
+}
+
+.header-a .banner {
+  width: 100%;
+  height: 350px;
+}
+.header-a .creative {
+  width: 100%;
+  padding: 100px 70px 100px 70px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+}
+.header-a .creative img {
+  width: 655px;
+  height: 650px;
+}
+.header-a .creative .creativetext button {
+  background-color: #274C5B;
+  color: white;
+  width: 166px;
+  border: none;
+  margin: 50px 0px 0px 0px;
+  height: 50px;
+  list-style: none;
+  border-radius: 10px;
+}
+.header-a .creative .creativetext {
+  width: 575px;
+}
+.header-a .creative .creativetext h1 {
+  color: #274C5B;
+  margin-top: 50px;
+}
+.header-a .creative .creativetext .sp {
+  color: #7EB693;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 36px;
+}
+.header-a .creative .creativetext p {
+  color: #525C60;
+  margin-top: 50px;
+}
+.header-a .creative .creativetext .twogrow {
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+}
+.header-a .creative .creativetext .twogrow .left-grow {
+  width: 300px;
+  align-items: center;
+  display: flex;
+  font-weight: 500;
+  gap: 20px;
+  font-size: 25px;
+}
+.header-a .creative .creativetext .twogrow .left-grow i {
+  font-size: 50px;
+  color: #7EB693;
+}
+.header-a .creative .creativetext .twogrow .left-grow span {
+  color: #274C5B;
+}
+.header-a .creative .creativetext .twogrow .right-grow {
+  width: 300px;
+  align-items: center;
+  display: flex;
+  font-weight: 500;
+  gap: 20px;
+  font-size: 25px;
+}
+.header-a .creative .creativetext .twogrow .right-grow i {
+  font-size: 50px;
+  color: #7EB693;
+}
+.header-a .creative .creativetext .twogrow .right-grow span {
+  color: #274C5B;
+}
+.header-a .choose img {
+  width: 100%;
+}
+.header-a .loreno {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header-a .loreno .loreno-text {
+  width: 700px;
+  height: 180px;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+}
+.header-a .loreno .loreno-text span {
+  font-size: 36px;
+  color: #7EB693;
+  margin-top: 20px;
+}
+.header-a .loreno .loreno-text h1 {
+  margin-top: 20px;
+  font-weight: 800;
+  font-size: 50px;
+  color: #274C5B;
+}
+.header-a .loreno .loreno-text p {
+  margin-top: 20px;
+  color: #525C60;
+}
+.header-a .loreno .loreno-img {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 70px;
+}
+.header-a .loreno .loreno-img .lorenos {
+  display: flex;
+  gap: 150px;
+}
+.header-a .loreno .loreno-img .lorenos .three-img {
+  display: flex;
+  flex-direction: column;
+}
+.header-a .loreno .loreno-img .lorenos .three-img .is {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-a .loreno .loreno-img .lorenos .three-img .is .isa {
+  display: flex;
+  gap: 10px;
+}
+.header-a .loreno .loreno-img .lorenos {
+  background-color: rgba(242, 245, 243, 0.8196078431);
+  width: 380px;
+}
+.header-a .loreno .loreno-img .lorenos img {
+  width: 370px;
+  height: 400px;
+  border-radius: 15px;
+}
+.header-a .loreno .loreno-img .lorenos h1 {
+  margin-top: 20px;
+  font-size: 25px;
+  color: #274C5B;
+  font-weight: 800;
+}
+.header-a .loreno .loreno-img .lorenos span {
+  color: #7EB693;
+  font-size: 22px;
+}
+.header-a .offer .offers {
+  width: 100%;
+  background-color: #274C5B;
+  padding: 100px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+.header-a .offer .offers .offer-text span {
+  font-size: 25px;
+  font-weight: 500;
+  color: #7EB693;
+}
+.header-a .offer .offers .offer-text h1 {
+  font-weight: 800;
+  color: #fff;
+  font-style: 50px;
+}
+.header-a .offer .offers .offer-img {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.header-a .offer .offers .offer-img .imgtoimg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header-a .offer .offers .offer-img .imgtoimg img {
+  width: 270px;
+  height: 250px;
+  border-radius: 40px;
+}
+.header-a .offer .offers .offer-img .imgtoimg p {
+  font-size: 25px;
+  font-weight: 500;
+  color: white;
+  margin-top: 10px;
+}
+
+.shop-header {
+  width: 100%;
+}
+.shop-header img {
+  width: 100%;
+}
+
+.shop-main {
+  width: 100%;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+.shop-main .shopone {
+  width: 100%;
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 150px;
+}
+.shop-main .shopone .shopimg .twobreak {
+  display: flex;
+}
+.shop-main .shopone .shopimg button {
+  width: 80px;
+  height: 35px;
+  border-radius: 10px;
+  border: 0px;
+  background-color: #274C5B;
+  color: white;
+}
+.shop-main .shopone .shopimg img {
+  width: 150px;
+  height: 200px;
+  margin-top: 20px;
+}
+.shop-main .shopone .shopimg i {
+  color: rgb(199, 135, 62);
+  font-size: 10px;
+}
+.shop-main .shopone .shopimg h1 {
+  font-size: 19px;
+  margin: 10px 0px;
+}
+.shop-main .shopone .shopimg span {
+  font-size: 18px;
+  font-weight: 700;
+  color: #274C5B;
+}
+.shop-main .shopone .shopimg span span {
+  color: #B8B8B8;
+  font-size: 13px;
+}
+
+footer {
+  width: 100%;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+}
+footer .footerimg {
+  margin-left: 200px;
+}
+footer .footerimg img {
+  width: 85%;
+}
+footer .footertext {
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+}
+footer .footertext .cu {
+  text-align: right;
+}
+footer .footertext .cu h1 {
+  font-weight: 700;
+  font-size: 30px;
+  color: #274C5B;
+}
+footer .footertext .cu h3 {
+  font-weight: 700;
+  font-size: 18px;
+}
+footer .footertext .cu p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #525C60;
+}
+footer .footertext .footerlineone {
+  width: 1px;
+  height: 300px;
+  border: 1px solid rgb(208, 205, 205);
+}
+footer .footertext .organick {
+  width: 400px;
+  text-align: center;
+}
+footer .footertext .organick p {
+  margin: 20px 0px;
+}
+footer .footertext .organick .footer-icons {
+  display: flex;
+  gap: 30px;
+  margin-left: 80px;
+}
+footer .footertext .organick .footer-icons i {
+  font-size: 25px;
+}
+footer .footertext .footerlinetwo {
+  width: 1px;
+  height: 300px;
+  border: 1px solid rgb(208, 205, 205);
+}
+footer .footertext .utility h1 {
+  font-weight: 700;
+  font-size: 30px;
+  color: #274C5B;
+}
+footer .footertext .utility h3 {
+  font-weight: 700;
+  font-size: 18px;
+}
+footer .footertext .utility p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #525C60;
+}
+
+.single-header {
+  width: 100%;
+}
+.single-header img {
+  width: 100%;
+  height: 350px;
+}
+
+.single-main .pistachios {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 100px 150px 50px 150px;
+  justify-content: space-between;
+}
+.single-main .pistachios .pistachiosimg img {
+  width: 400px;
+  height: 400px;
+}
+.single-main .pbottom {
+  width: 100%;
+}
+.single-main .pbottom img {
+  width: 700px;
+  height: 150px;
+  margin-left: 400px;
+}/*# sourceMappingURL=style.css.map */
